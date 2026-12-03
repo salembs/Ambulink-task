@@ -1,14 +1,12 @@
 # Smartwatch Alert & Smart Ambulance Box
 
-![System Architecture](docs/architecture.png)
 
-🔗 [View the interactive diagram live on Mermaid](https://mermaid.ai/view/7751f0bd-ab29-4e04-9001-d90444d2c3d6)
 
 An IoT-based emergency monitoring system connecting patients, ambulances and medical managers through a smartwatch, an embedded ambulance unit and a central platform.
 
-> ⚠️ **Prototype only.** This is not a certified medical emergency system. Real deployment would require additional safety engineering, cybersecurity, privacy controls and regulatory validation.
+![System Architecture](https://github.com/salembs/Ambulink-task/blob/78b04ea3d046eb1bdc76a605e800a8c0891d0758/System%20Architecture.jpg)
 
----
+🔗 [View the interactive diagram live on Mermaid](https://mermaid.ai/view/7751f0bd-ab29-4e04-9001-d90444d2c3d6)
 
 ## Overview
 
